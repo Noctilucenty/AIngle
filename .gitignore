@@ -1,7 +1,27 @@
-≈venv311/
+# Python
+venv311/
 .venv/
+venv/
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Env / secrets
 .env
+.env.*
+*.key
+
+# OS / editor junk
+.DS_Store
+.vscode/
+.idea/
+
+# App data (edit if you actually want these tracked)
 aingle.db
 uploads/
+
+
