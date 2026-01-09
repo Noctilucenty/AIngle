@@ -1,0 +1,8 @@
+fastapi
+numpy>=1.26
+pillow
+pillow>=10.0.0
+pydantic
+python-multipart
+sqlalchemy>=2.0
+uvicorn[standard]
