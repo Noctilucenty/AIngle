@@ -25,3 +25,8 @@ aingle.db
 uploads/
 
 
+
+venv311/
+.venv/
+venv/
+
